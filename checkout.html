@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | SellBay</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">SellBay</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">Back to Cart</a>
+        </nav>
+    </header>
+
+    <main class="checkout-page">
+
+        <h1>Checkout</h1>
+        <p class="checkout-intro">Complete your delivery information below.</p>
+
+        <div class="checkout-layout">
+
+            <section class="checkout-form-section">
+
+                <h2>Delivery Information</h2>
+
+                <form id="checkout-form">
+
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" required>
+
+                    <label for="customer-phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="07XXXXXXXX"
+                        pattern="^(07|01)[0-9]{8}$"
+                        required
+                    >
+
+                    <label for="customer-county">County</label>
+                    <input type="text" id="customer-county" required>
+
+                    <label for="customer-town">Town</label>
+                    <input type="text" id="customer-town" required>
+
+                    <label for="customer-estate">Estate / Area</label>
+                    <input type="text" id="customer-estate" required>
+
+                    <label for="customer-address">Delivery Address / Directions</label>
+                    <textarea id="customer-address" rows="3" required></textarea>
+
+                    <h2>Payment Preference</h2>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="M-Pesa" required>
+                        M-Pesa
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="Cash on Delivery">
+                        Cash on Delivery
+                    </label>
+
+                    <button type="submit" class="place-order-btn">
+                        Place Demo Order
+                    </button>
+
+                    <p class="checkout-disclaimer">
+                        Demo checkout only. No payment will be collected and no delivery will be arranged.
+                    </p>
+
+                </form>
+
+                <div id="order-feedback" class="order-feedback" aria-live="polite"></div>
+
+            </section>
+
+            <aside class="checkout-summary">
+
+                <h2>Your Order</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="checkout-total-row">
+                    <span>Subtotal</span>
+                    <strong id="checkout-subtotal">KSh 0</strong>
+                </div>
+
+                <div class="checkout-total-row">
+                    <span>Delivery</span>
+                    <strong id="checkout-delivery">KSh 0</strong>
+                </div>
+
+                <div class="checkout-grand-total">
+                    <span>Total</span>
+                    <strong id="checkout-total">KSh 0</strong>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="js/products.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+
+</body>
+</html>
+
